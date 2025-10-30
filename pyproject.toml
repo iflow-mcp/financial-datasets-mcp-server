@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server"
+name = "iflow-mcp_financial-datasets-mcp-server"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -9,3 +9,6 @@ dependencies = [
     "mcp[cli]>=1.3.0",
     "python-dotenv>=1.0.0",
 ]
+
+[project.scripts]
+financial-datasets-mcp-server = "server:main"
